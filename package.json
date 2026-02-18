@@ -1,0 +1,9 @@
+{
+  "name": "chell",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:local": "bun scripts/install.sh.ts",
+    "sys-install": "bun scripts/sys_install.sh.ts"
+  }
+}
